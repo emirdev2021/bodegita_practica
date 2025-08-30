@@ -30,6 +30,7 @@ ALLOWED_HOSTS = []
 
 # Application definition
 
+#En installed apps van las apps que hemos creado
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -38,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     "inventario",  # <-- nuestra app de stock
+    "ventas",     # <-- nuestra app de ventas
 ]
 
 MIDDLEWARE = [
